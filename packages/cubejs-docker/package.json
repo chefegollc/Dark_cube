@@ -9,7 +9,7 @@
     "node": ">=18.0.0"
   },
   "dependencies": {
-    "@cubejs-backend/athena-driver": "1.6.44",
+    "@cubejs-backend/athena-driver": "1.6.70",
     "@cubejs-backend/bigquery-driver": "1.6.44",
     "@cubejs-backend/clickhouse-driver": "1.6.44",
     "@cubejs-backend/crate-driver": "1.6.44",
