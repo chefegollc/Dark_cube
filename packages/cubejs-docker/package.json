@@ -27,7 +27,7 @@
     "@cubejs-backend/mssql-driver": "1.6.44",
     "@cubejs-backend/mysql-driver": "1.6.44",
     "@cubejs-backend/oracle-driver": "1.6.44",
-    "@cubejs-backend/pinot-driver": "1.6.44",
+    "@cubejs-backend/pinot-driver": "1.6.70",
     "@cubejs-backend/postgres-driver": "1.6.44",
     "@cubejs-backend/prestodb-driver": "1.6.44",
     "@cubejs-backend/questdb-driver": "1.6.44",
