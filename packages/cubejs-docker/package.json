@@ -15,7 +15,7 @@
     "@cubejs-backend/crate-driver": "1.6.44",
     "@cubejs-backend/databricks-jdbc-driver": "1.6.44",
     "@cubejs-backend/dbt-schema-extension": "1.6.44",
-    "@cubejs-backend/dremio-driver": "1.6.44",
+    "@cubejs-backend/dremio-driver": "1.6.70",
     "@cubejs-backend/druid-driver": "1.6.44",
     "@cubejs-backend/duckdb-driver": "1.6.44",
     "@cubejs-backend/elasticsearch-driver": "1.6.44",
