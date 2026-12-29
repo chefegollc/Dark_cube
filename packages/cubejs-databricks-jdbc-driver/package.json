@@ -31,7 +31,7 @@
   ],
   "dependencies": {
     "@cubejs-backend/base-driver": "1.6.44",
-    "@cubejs-backend/jdbc-driver": "1.6.44",
+    "@cubejs-backend/jdbc-driver": "1.6.70",
     "@cubejs-backend/schema-compiler": "1.6.44",
     "@cubejs-backend/shared": "1.6.44",
     "node-fetch": "^2.6.1",
