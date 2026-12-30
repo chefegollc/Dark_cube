@@ -73,7 +73,7 @@
     "dist/src"
   ],
   "dependencies": {
-    "@cubejs-backend/athena-driver": "1.6.44",
+    "@cubejs-backend/athena-driver": "1.6.70",
     "@cubejs-backend/base-driver": "1.6.44",
     "@cubejs-backend/bigquery-driver": "1.6.44",
     "@cubejs-backend/clickhouse-driver": "1.6.44",
